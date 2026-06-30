@@ -1,0 +1,4 @@
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
+export const metadata: Metadata = pageMetadata({ title: 'Contact | Prime Code Labs', description: 'Contact Prime Code Labs for brand, wholesale, product, or customer support inquiries.', path: '/contact', keywords: ['contact Prime Code', 'Prime Code support'] });
+export default function ContactPage(){return <><section className="page-hero"><div className="kicker">Contact</div><h1>Contact Prime Code.</h1><p>For product, brand, wholesale, or support inquiries, reach out to the Prime Code team.</p></section><section className="section center"><div className="card" style={{maxWidth:760, margin:'0 auto'}}><h3>Email</h3><p>primecodelabs@gmail.com</p><a className="button" href="mailto:primecodelabs@gmail.com">Send Email →</a></div></section></>}

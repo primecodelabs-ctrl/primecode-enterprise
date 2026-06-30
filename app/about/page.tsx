@@ -1,0 +1,4 @@
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
+export const metadata: Metadata = pageMetadata({ title: 'About | Prime Code Labs', description: 'Prime Code Labs is a premium wellness supplement brand focused on purposeful formulas and refined customer experience.', path: '/about', keywords: ['Prime Code Labs', 'supplement brand'] });
+export default function AboutPage(){return <><section className="page-hero"><div className="kicker">About</div><h1>Premium wellness with purpose.</h1><p>Prime Code Labs is built for customers who want a more refined, transparent, and trustworthy supplement experience.</p></section><section className="section two-col"><div><h2>Our standard.</h2></div><div><p>We combine premium visual identity, purposeful formula strategy, and science-led communication to create a wellness brand prepared for long-term growth.</p></div></section></>}
